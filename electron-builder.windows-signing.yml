@@ -1,0 +1,8 @@
+extends: ./electron-builder.yml
+forceCodeSigning: true
+win:
+  azureSignOptions:
+    publisherName: ROMAN HAPANTSOV
+    endpoint: https://eus.codesigning.azure.net/
+    codeSigningAccountName: synthetifyartifactsign
+    certificateProfileName: ROMAN HAPANTSOV
