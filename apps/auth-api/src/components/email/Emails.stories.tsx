@@ -148,7 +148,7 @@ export const TeamInviteAdminDark: Story = {
     scheme: "dark",
     email: renderTeamInviteEmail({
       inviterEmail: "norbert@example.com",
-      serverName: "Nightly Labs Build Server",
+      serverName: "Roman Hapantsov Build Server",
       inviteUrl: INVITE_URL,
       role: "admin",
     }),
@@ -172,7 +172,7 @@ export const Welcome: Story = {
 };
 
 export const WelcomeDark: Story = {
-  args: { scheme: "dark", email: renderWelcomeEmail({ plan: "pro", serverName: "Nightly Labs Build Server" }) },
+  args: { scheme: "dark", email: renderWelcomeEmail({ plan: "pro", serverName: "Roman Hapantsov Build Server" }) },
 };
 
 export const WelcomeMobile: Story = {
