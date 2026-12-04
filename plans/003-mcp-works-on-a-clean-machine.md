@@ -26,7 +26,7 @@ are the ones being implemented.
 | Decision | Choice |
 |----------|--------|
 | Managed JavaScript runtime | Bun, one file, no symlinks to repair |
-| Bun version and cadence | 1.4.2, moved at release preparation by `bun run pin:bun-runtime` |
+| Bun version and cadence | 1.4.5, moved at release preparation by `bun run pin:bun-runtime` |
 | x64 build variant | `baseline`, because a plain x64 Bun needs AVX2 |
 | Configuration policy | The panel is authoritative. No opt-out |
 | Reach | Through native OAuth, not through `mcp-remote` |

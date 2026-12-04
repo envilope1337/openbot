@@ -420,7 +420,7 @@ to agree:
 
 ```bash
 bun run pin:bun-runtime         # the newest published release
-bun run pin:bun-runtime 1.4.2   # one exact version
+bun run pin:bun-runtime 1.4.5   # one exact version
 ```
 
 It works like the OpenCode script: it downloads all five platform tarballs, checks
