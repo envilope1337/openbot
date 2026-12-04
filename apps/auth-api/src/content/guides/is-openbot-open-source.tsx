@@ -141,14 +141,10 @@ export function IsOpenBotOpenSource() {
       </p>
 
       <h3>Can I self-host OpenBot?</h3>
-      <p>
-        Yes. You can run it on your own computer or on your own server, with no paid plan.
-      </p>
+      <p>Yes. You can run it on your own computer or on your own server, with no paid plan.</p>
 
       <h3>Can I fork OpenBot and sell it?</h3>
-      <p>
-        Yes. The MIT License allows a fork, a paid product and a paid service built on the code.
-      </p>
+      <p>Yes. The MIT License allows a fork, a paid product and a paid service built on the code.</p>
     </>
   );
 }

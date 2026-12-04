@@ -2,7 +2,7 @@
 
 Version: 2.0
 
-Date: 2026-11-04
+Date: 2026-12-04
 
 ## How to sign
 
@@ -22,9 +22,8 @@ The text of the agreement follows. It is the same text as the PDF.
 
 ## For Individual and Corporate Contributors
 
-This Contributor License Agreement ("Agreement" or "CLA") is entered into between Roman Hapantsov
-sp. z o.o., with its registered address at Trzebunia 513, 32-438 Trzebunia, Poland, operating the
-OpenBot project ("OpenBot"), and the individual or legal entity identified below (the
+This Contributor License Agreement ("Agreement" or "CLA") is entered into between Roman Hapantsov,
+operating the OpenBot project ("OpenBot"), and the individual or legal entity identified below (the
 "Contributor").
 
 The purpose of this Agreement is to clarify the intellectual property rights granted to OpenBot in

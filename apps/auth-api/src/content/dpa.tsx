@@ -6,8 +6,8 @@ export function Dpa() {
       <p>
         This Data Processing Addendum ("DPA") forms an integral part of the{" "}
         <Link to="/terms">OpenBot Terms &amp; Conditions</Link> or any other applicable agreement (the "Agreement")
-        between Roman Hapantsov, operating as OpenBot (the "Processor"), and the customer accepting the
-        Agreement (the "Controller").
+        between Roman Hapantsov, operating as OpenBot (the "Processor"), and the customer accepting the Agreement (the
+        "Controller").
       </p>
       <p>
         This DPA applies where OpenBot Processes Personal Data on behalf of the Controller in connection with the
@@ -41,8 +41,8 @@ export function Dpa() {
           under this DPA.
         </li>
         <li>
-          <strong>"Processor"</strong> means Roman Hapantsov, operating under the name OpenBot, insofar as it
-          Processes Personal Data on behalf of the Controller pursuant to this DPA.
+          <strong>"Processor"</strong> means Roman Hapantsov, operating under the name OpenBot, insofar as it Processes
+          Personal Data on behalf of the Controller pursuant to this DPA.
         </li>
         <li>
           <strong>"Personal Data"</strong> means any information relating to an identified or identifiable natural

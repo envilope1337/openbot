@@ -201,8 +201,7 @@ export const VIKTOR_COMPARISON: Comparison = {
     },
     {
       question: "Is Viktor open source?",
-      answer:
-        "No. Viktor is a closed service. OpenBot's source code is on GitHub under the MIT License.",
+      answer: "No. Viktor is a closed service. OpenBot's source code is on GitHub under the MIT License.",
     },
   ],
   sources: [

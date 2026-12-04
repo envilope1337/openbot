@@ -12,9 +12,7 @@ export function CommercialLicense() {
         1.1 "Software" means the OpenBot software, in source and object code form, in all versions released during the
         Term.
       </p>
-      <p>
-        1.2 "Licensor" means Roman Hapantsov, the operator of the OpenBot project.
-      </p>
+      <p>1.2 "Licensor" means Roman Hapantsov, the operator of the OpenBot project.</p>
       <p>1.3 "Licensee" means the legal entity or individual identified in the Order.</p>
       <p>
         1.4 "Commercial Use" means any use of the Software by or on behalf of a legal entity, or by any individual
@@ -72,8 +70,8 @@ export function CommercialLicense() {
       <p>
         2.1 Grant. Subject to payment of the Fees and compliance with this license, the Licensor grants the Licensee a
         non-exclusive, non-transferable, non-sublicensable (except as permitted by clause 5.1), worldwide license during
-        the Term for the paid services of this agreement, for the number of Seats purchased. The code itself stays
-        under the MIT License at all times.
+        the Term for the paid services of this agreement, for the number of Seats purchased. The code itself stays under
+        the MIT License at all times.
       </p>
       <p>
         2.2 Seat assignment. Each Seat is filled by one individual, added by email address to one or more Servers
@@ -374,8 +372,7 @@ export function CommercialLicense() {
         purposes of this license. The Licensor sends all notices to the Licensee by email to the email addresses in the
         Order. The Licensee shall keep those email addresses up to date. A notice sent by email to the Licensee takes
         effect when sent. Notices to the Licensor are sent by email to{" "}
-        <a href={`mailto:${LICENSES_EMAIL}`}>{LICENSES_EMAIL}</a> or by registered mail to Trzebunia 513, 32-438
-        Trzebunia, Poland, and take effect on receipt.
+        <a href={`mailto:${LICENSES_EMAIL}`}>{LICENSES_EMAIL}</a> and take effect when sent.
       </p>
       <p>
         12.4 Severability. If any provision of this license is held invalid or unenforceable, the remaining provisions

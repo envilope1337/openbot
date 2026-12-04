@@ -96,8 +96,7 @@ export const MUSE_COMPARISON: Comparison = {
     {
       icon: "tag",
       topic: "Price and account",
-      openbot:
-        "Free for any use, commercial or not. Your agents use the plans you already pay for.",
+      openbot: "Free for any use, commercial or not. Your agents use the plans you already pay for.",
       rival:
         "Free with a weekly usage limit. Power costs $20 a month and Maximum $100 a month. An account is required. Availability depends on where you live.",
       better: "openbot",

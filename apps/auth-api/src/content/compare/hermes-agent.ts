@@ -98,8 +98,7 @@ export const HERMES_AGENT_COMPARISON: Comparison = {
     {
       icon: "tag",
       topic: "Price and account",
-      openbot:
-        "Free for any use, commercial or not. Your agents use the plans you already pay for.",
+      openbot: "Free for any use, commercial or not. Your agents use the plans you already pay for.",
       rival:
         "Free under the MIT license, also for commercial use. No account is necessary. You pay your model provider, and Hermes Cloud if you use it.",
       better: "rival",

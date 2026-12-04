@@ -90,8 +90,7 @@ export const INSTINCT_COMPARISON: Comparison = {
     {
       icon: "tag",
       topic: "Price and account",
-      openbot:
-        "Free for any use, commercial or not. Your agents use the plans you already pay for.",
+      openbot: "Free for any use, commercial or not. Your agents use the plans you already pay for.",
       rival:
         "Currently free by invitation. The terms say Instinct will notify users before any new fees become payable. You sign in with a phone number.",
     },
@@ -196,8 +195,7 @@ export const INSTINCT_COMPARISON: Comparison = {
     },
     {
       question: "Is Instinct open source?",
-      answer:
-        "No. Instinct is a closed service. OpenBot's source code is on GitHub under the MIT License.",
+      answer: "No. Instinct is a closed service. OpenBot's source code is on GitHub under the MIT License.",
     },
   ],
   sources: [

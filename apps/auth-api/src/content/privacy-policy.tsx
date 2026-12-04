@@ -10,8 +10,8 @@ export function PrivacyPolicy() {
   return (
     <>
       <p>
-        This Privacy Policy describes how Roman Hapantsov, the operator of OpenBot ("OpenBot,"
-        "we," "us," or "our"), processes personal data in connection with the Services.
+        This Privacy Policy describes how Roman Hapantsov, the operator of OpenBot ("OpenBot," "we," "us," or "our"),
+        processes personal data in connection with the Services.
       </p>
       <p>
         OpenBot is operated from Poland and is available to users worldwide. It provides a platform that allows users to
@@ -36,10 +36,10 @@ export function PrivacyPolicy() {
 
       <h2>About Our Services</h2>
       <p>
-        OpenBot provides an open source platform that enables users to create, customize, and manage AI agents to
-        assist with various tasks, including research, content creation, software development, project management, and
-        workflow automation. Users can assign specific roles to agents, organise them into collaborative teams, and
-        automate recurring activities.
+        OpenBot provides an open source platform that enables users to create, customize, and manage AI agents to assist
+        with various tasks, including research, content creation, software development, project management, and workflow
+        automation. Users can assign specific roles to agents, organise them into collaborative teams, and automate
+        recurring activities.
       </p>
       <p>
         The platform supports integrations with third-party AI providers and external applications, as well as a

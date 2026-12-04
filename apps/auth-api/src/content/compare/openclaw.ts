@@ -97,8 +97,7 @@ export const OPENCLAW_COMPARISON: Comparison = {
     {
       icon: "tag",
       topic: "Price and account",
-      openbot:
-        "Free for any use, commercial or not. Your agents use the plans you already pay for.",
+      openbot: "Free for any use, commercial or not. Your agents use the plans you already pay for.",
       rival:
         "Free under the MIT license, also for commercial use. No subscription and no hosted tier. You pay your model provider, and a VPS if you rent one.",
       better: "rival",

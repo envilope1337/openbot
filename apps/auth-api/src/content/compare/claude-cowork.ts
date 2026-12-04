@@ -98,8 +98,7 @@ export const CLAUDE_COWORK_COMPARISON: Comparison = {
     {
       icon: "tag",
       topic: "Price and account",
-      openbot:
-        "Free for any use, commercial or not. Your agents use the plans you already pay for.",
+      openbot: "Free for any use, commercial or not. Your agents use the plans you already pay for.",
       rival:
         "Needs a paid Claude plan. Pro starts at $17 a month with annual billing, Max is $100 a month and Ultra is $200 a month. Team and Enterprise also include Cowork.",
       better: "openbot",

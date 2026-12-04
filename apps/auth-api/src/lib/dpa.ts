@@ -1,6 +1,6 @@
 export const DPA_ROUTE = "/dpa";
 
-export const DPA_UPDATED_AT = "2026-11-20";
+export const DPA_UPDATED_AT = "2026-12-04";
 
 export const DPA_META = {
   title: "OpenBot Data Processing Addendum",

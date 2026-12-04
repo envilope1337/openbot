@@ -103,8 +103,7 @@ export const PAPERCLIP_COMPARISON: Comparison = {
     {
       icon: "tag",
       topic: "Price and account",
-      openbot:
-        "Free for any use, commercial or not. Your agents use the plans you already pay for.",
+      openbot: "Free for any use, commercial or not. Your agents use the plans you already pay for.",
       rival:
         "Free under the MIT license, also for commercial use, with no Paperclip account. You pay for the agent tools, and for a server if you rent one.",
       better: "rival",

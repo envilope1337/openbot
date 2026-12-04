@@ -98,8 +98,7 @@ export const GROK_BOT_COMPARISON: Comparison = {
     {
       icon: "tag",
       topic: "Price and account",
-      openbot:
-        "Free for any use, commercial or not. Your agents use the plans you already pay for.",
+      openbot: "Free for any use, commercial or not. Your agents use the plans you already pay for.",
       rival:
         "Included with X Subscription Premium ($30 a month), Super ($100) and Ultra ($200). Eligible existing paid Cursor and SuperGrok plans still work.",
       better: "openbot",

@@ -51,12 +51,8 @@ export function Terms() {
       </p>
 
       <h2>Free Use</h2>
-      <p>
-        OpenBot is available free of charge and the software is released under the MIT License.
-      </p>
-      <p>
-        Users may operate OpenBot on their own computers without purchasing a Hosted Server or a paid plan.
-      </p>
+      <p>OpenBot is available free of charge and the software is released under the MIT License.</p>
+      <p>Users may operate OpenBot on their own computers without purchasing a Hosted Server or a paid plan.</p>
 
       <h2>Commercial plans</h2>
       <p>
@@ -142,12 +138,12 @@ export function Terms() {
       </p>
       <p>Credits that you buy do not expire.</p>
       <p>
-        A paid plan also includes free Credits each month: 50 Credits for a Starter plan, and 100
-        Credits for a Team plan plus 50 Credits for each user after the first. The free Credits go to the balance of
-        the license owner at the start of each paid month, also during a yearly license. A free trial does not include
-        them. OpenBot uses free Credits before bought Credits. Free Credits that are not used expire at the end of their
-        month. When the owner moves free Credits to a server, they keep the same end date. When a license changes during
-        a month, the free Credits of that month do not change. Free Credits have no cash value and are not refunded.
+        A paid plan also includes free Credits each month: 50 Credits for a Starter plan, and 100 Credits for a Team
+        plan plus 50 Credits for each user after the first. The free Credits go to the balance of the license owner at
+        the start of each paid month, also during a yearly license. A free trial does not include them. OpenBot uses
+        free Credits before bought Credits. Free Credits that are not used expire at the end of their month. When the
+        owner moves free Credits to a server, they keep the same end date. When a license changes during a month, the
+        free Credits of that month do not change. Free Credits have no cash value and are not refunded.
       </p>
       <p>
         You can buy Credits for your own balance or for the balance of a server where you are an active member. The
@@ -261,8 +257,8 @@ export function Terms() {
         The paid Commercial License plans are optional and cover the services in this agreement, not the code itself.
       </p>
       <p>
-        OpenBot and its associated intellectual property rights belong to Roman Hapantsov, except for
-        third-party components, which remain subject to their respective licences.
+        OpenBot and its associated intellectual property rights belong to Roman Hapantsov, except for third-party
+        components, which remain subject to their respective licences.
       </p>
       <p>
         The OpenBot name, logos, trademarks, and other branding elements are protected by applicable intellectual
@@ -910,13 +906,7 @@ export function Terms() {
 
       <h2>Your Comments and Concerns</h2>
       <p>The Platform is operated by OpenBot:</p>
-      <p>
-        Roman Hapantsov.
-        <br />
-        Trzebunia 513, 32-438 Trzebunia, Poland
-        <br />
-        +48 515901078
-      </p>
+      <p>Roman Hapantsov.</p>
       <p>
         All inquiries, feedback, comments, requests for technical support, and other communications concerning the
         Platform should be addressed to: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
